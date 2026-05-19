@@ -81,7 +81,7 @@ def example_1():
     """
     print("\n===== 示例 1：最简单的 Agent =====")
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai")
+    model = init_chat_model("deepseek-chat", model_provider="openai")
     # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
     # init_chat_model：初始化聊天模型
     # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -251,7 +251,7 @@ def example_2():
         #   - 参数类型注解要准确
         # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai")
+    model = init_chat_model("deepseek-chat", model_provider="openai")
 
     agent = create_agent(
         model=model,
@@ -317,7 +317,7 @@ def example_3():
             return f"{value}°F = {(value - 32) * 5 / 9:.1f}°C"
         return "错误：单位必须是 'C' 或 'F'"
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai")
+    model = init_chat_model("deepseek-chat", model_provider="openai")
 
     agent = create_agent(
         model=model,
@@ -378,7 +378,7 @@ def example_4():
     # 也可以用这些类显式构建消息，更加清晰。
     # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai")
+    model = init_chat_model("deepseek-chat", model_provider="openai")
 
     agent = create_agent(
         model=model,
@@ -475,7 +475,7 @@ def example_5():
         return f"当前时间: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}"
 
     model = init_chat_model(
-        "doubao-seed-2.0-lite",
+        "deepseek-chat",
         model_provider="openai",
         temperature=0.5,
         timeout=30,
@@ -545,4 +545,4 @@ def main(example_number: int):
 
 
 if __name__ == "__main__":
-    main(1)
+    main(2)

@@ -71,7 +71,7 @@ def example_1():
         }
         return str(bills.get(account_id, {"status": "账户不存在"}))
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
 
     # 路由器代理
     router_agent = create_agent(
@@ -214,7 +214,7 @@ def example_2():
                 return info
         return "暂无相关信息"
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
 
     # 路由器
     router_agent = create_agent(
@@ -326,7 +326,7 @@ def example_3():
         """专家分析复杂问题。"""
         return f"专家分析：{issue[:50]}...\n建议：需要进一步排查，预计 2 小时内回复"
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
 
     # 评估代理
     evaluator_agent = create_agent(
@@ -492,7 +492,7 @@ def example_4():
         """通用帮助。"""
         return f"已收到您的问题：{question[:30]}... 正在为您转接相关专员"
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
 
     # 路由器
     router_agent = create_agent(
@@ -640,7 +640,7 @@ def example_5():
         }
         return advices.get(symptom, "建议咨询专业医生")
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
 
     # 一级路由器：领域分类
     router_agent = create_agent(
@@ -799,7 +799,7 @@ def example_6():
         }
         return kb.get(topic, "暂无相关运营信息")
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
 
     # 创建各领域代理
     tech_agent = create_agent(

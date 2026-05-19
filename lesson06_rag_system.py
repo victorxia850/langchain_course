@@ -328,7 +328,7 @@ def example_2():
         return output
 
     # 7. 创建 Agent（集成检索工具）
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0)
 
     agent = create_agent(
         model=model,
@@ -765,7 +765,7 @@ def example_4():
         return "\n".join([f"[{doc.metadata.get('topic')}] {doc.page_content}" for doc in results])
 
     # 5. 初始化模型
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
 
     # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
     # 6. InMemorySaver 详解：Agent 的“记忆”系统
@@ -902,7 +902,7 @@ def example_5():
         return "\n".join([f"- {doc.page_content}" for doc in docs])
 
     # 5. 初始化模型
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
 
     # 6. 创建产品顾问 Agent
     agent = create_agent(

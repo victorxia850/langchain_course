@@ -154,7 +154,7 @@ def example_1():
     #   4. 如有错误，检查语法并重试 (sql_db_query_checker)
     # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0)
 
     # 创建 SQL 工具包
     toolkit = SQLDatabaseToolkit(db=db, llm=model)
@@ -256,7 +256,7 @@ def example_2():
         except Exception as e:
             return f"❌ 查询执行失败: {str(e)}"
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0)
 
     agent = create_agent(
         model=model,
@@ -357,7 +357,7 @@ def example_3():
         except Exception as e:
             return f"❌ 查询执行失败: {str(e)}"
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
 
     agent = create_agent(
         model=model,
@@ -485,7 +485,7 @@ def example_4():
         except Exception as e:
             return f"❌ 查询失败: {str(e)}"
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
 
     agent = create_agent(
         model=model,
@@ -544,7 +544,7 @@ def example_5():
         except Exception as e:
             return f"❌ 查询失败: {str(e)}"
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0)
 
     # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
     # 3. 使用 LangGraph 的 interrupt_before 机制

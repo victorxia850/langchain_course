@@ -1,7 +1,30 @@
 [project]
-name = "langchain-course-main"
+name = "langchain-course"
 version = "0.1.0"
-description = "Add your description here"
+description = "LangChain, Langgraph and Deepagents Course - Learn to build LLM applications"
 readme = "README.md"
 requires-python = ">=3.12"
-dependencies = []
+authors = [
+    { name = "victorxia850@gmail.com", email = "victorxia850@gmail.com" }
+]
+
+dependencies = [
+    "langchain>=0.3.0",
+    "langchain-core>=0.3.0",
+    "langchain-openai>=0.2.0",
+    "langchain-community>=0.3.0",
+    "langchain-text-splitters>=0.3.0",
+    "langgraph>=0.2.0",
+    "langgraph-checkpoint>=0.2.0",
+    "fastapi>=0.115.0",
+    "uvicorn>=0.30.0",
+    "flask>=3.0.0",
+    "pydantic>=2.0.0",
+    "python-dotenv>=1.0.0",
+    "psycopg>=3.1.0",
+    "psycopg-pool>=3.1.0",
+    "bcrypt>=4.0.0",
+    "pyyaml>=6.0.0",
+    "fastmcp>=0.1.0",
+    "langfuse>=0.0.60",
+]

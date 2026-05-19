@@ -50,7 +50,7 @@ def example_1():
     # 生产环境应使用 AsyncSqliteStore 或 PostgresSaver。
     # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.5)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.5)
 
     # 创建带记忆的 Agent
     agent = create_agent(model=model, system_prompt="你是一个聊天助手，记住我们聊过的内容。", checkpointer=checkpointer)
@@ -134,7 +134,7 @@ def example_2():
     #     - 适合：用户画像、历史记录、个性化
     # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.5)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.5)
 
     agent = create_agent(model=model, system_prompt="你是一个友好的助手。", checkpointer=checkpointer)
 
@@ -218,7 +218,7 @@ def example_3():
         InMemorySaver()
     )  # MemorySaver()是老版本写法 LangGraph 在新版本中将 MemorySaver 重命名为 InMemorySaver，命名更清晰（InMemory 明确表达"内存中"的意思
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.5, max_tokens=300)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.5, max_tokens=300)
 
     agent = create_agent(
         model=model,
@@ -332,7 +332,7 @@ def example_4():
 
     checkpointer = InMemorySaver()
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
 
     agent = create_agent(
         model=model,
@@ -434,7 +434,7 @@ def example_5():
             return f"预约 {appointment_id} 已取消"
         return f"未找到预约 {appointment_id}"
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
 
     agent = create_agent(
         model=model,
@@ -531,7 +531,7 @@ def example_6():
         # 表已存在时不会重复创建（幂等操作）
         # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-        model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.5)
+        model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.5)
 
         agent = create_agent(
             model=model,

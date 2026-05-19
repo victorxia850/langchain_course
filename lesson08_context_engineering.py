@@ -136,7 +136,7 @@ def example_1():
         print(f"━━━━━━━━━━━━━━━━━━{runtime.context.user_id}━━━━━━━━━━━━━━━━━━━━")
         return None
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0)
 
     agent = create_agent(
         model=model,
@@ -263,7 +263,7 @@ def example_2():
             print(f"[状态追踪] 当前话题: {topic}")
         return None
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0)
 
     agent = create_agent(
         model=model,
@@ -424,7 +424,7 @@ def example_3():
         store.put(("preferences",), user_id, preferences)
         return f"已保存: {key} = {value}"
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0)
 
     agent = create_agent(
         model=model,
@@ -546,7 +546,7 @@ def example_4():
             return "暂无历史记录"
         return f"共 {len(logs)} 条记录"
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0)
 
     agent = create_agent(
         model=model,
@@ -655,7 +655,7 @@ def example_5():
 
         return output
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
 
     agent = create_agent(
         model=model,
@@ -776,7 +776,7 @@ def example_6():
             return f"用户 {data['name']}，年龄 {data['age']}，保存时间：{data['saved_at']}"
         return "暂无资料，请先保存。"
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0)
 
     agent = create_agent(
         model=model,
@@ -902,7 +902,7 @@ def example_7():
                 return f"用户: {profile.value['name']}"
             return "暂无记录"
 
-        model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0)
+        model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0)
 
         agent = create_agent(
             model=model,

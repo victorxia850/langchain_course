@@ -139,7 +139,7 @@ def example_1():
         """简单搜索工具。"""
         return f"搜索结果：关于 '{query}' 的相关信息..."
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
 
     # 方式 1：使用 create_agent（Lesson 5 学过）
     # 需要手动定义所有工具，包括文件操作
@@ -227,7 +227,7 @@ def example_2():
     #    在文件中搜索关键词
     # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
 
     # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
     # Checkpointer：跨 invoke 保持文件状态
@@ -313,7 +313,7 @@ def example_3():
     #   - 任何需要分解的复杂任务
     # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
 
     # 创建 Checkpointer，跨 invoke 保持任务状态
 
@@ -407,7 +407,7 @@ def example_4():
     #   Deep Agents: 内置 task 工具，自动处理所有细节
     # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
 
     agent = create_deep_agent(
         model=model,
@@ -468,7 +468,7 @@ def example_5():
     #   处理需要多步骤、多工具协作的复杂任务
     # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
 
     # 创建 Checkpointer，跨 invoke 保持完整工作流状态
 

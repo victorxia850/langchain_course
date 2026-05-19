@@ -138,7 +138,7 @@ def example_1():
         return "\n".join(results)
 
     # 初始化模型
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
 
     # 初始化 PostgresSaver 检查点保存器（使用连接池）
     checkpointer = get_checkpointer()
@@ -354,7 +354,7 @@ def example_2():
         return essay_db.get(topic, f"关于 '{topic}' 的摘要：这是一个重要的话题，值得深入研究和讨论。")
 
     # 初始化模型
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.5)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.5)
 
     # 创建 Agent
     agent = create_agent(
@@ -479,7 +479,7 @@ def example_3():
         return f"暂无法查询 {region} 地区的 {metric} 指标数据"
 
     # 初始化模型
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
 
     # 创建数据分析 Agent
     agent = create_agent(
@@ -634,7 +634,7 @@ def example_4():
         return email_db.get(user_id, f"未找到用户 {user_id} 的邮箱")
 
     # 初始化模型
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
 
     # 初始化 PostgresSaver 检查点保存器（使用连接池）
     checkpointer = get_checkpointer()
@@ -843,7 +843,7 @@ def example_5():
         return f"用户 {user_id} 的账户余额为 ¥{balance}"
 
     # 初始化模型
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
 
     # 初始化 PostgresSaver 检查点保存器（使用连接池）
     checkpointer = get_checkpointer()

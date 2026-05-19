@@ -12,7 +12,7 @@
 
 ### 模块 1.1：环境搭建与快速入门
 - LangChain 生态系统概述
-- 安装配置（`pip install langchain`）
+- 安装配置（使用`pip install langchain`或`uv sync`导入项目所有依赖
 - 第一个 Hello World 应用
 - 基础 LLM 调用与消息格式
 - 流式输出基础

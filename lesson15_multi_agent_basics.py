@@ -162,7 +162,7 @@ def example_1():
     # ===== 创建各领域专用 Agent =====
 
     # 初始化模型
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
 
     # 研究 Agent（独立 agent，负责文献搜索）
     research_agent = create_agent(
@@ -331,7 +331,7 @@ def example_2():
         return f"暂无 '{subject}' 的标准学习计划，建议咨询专业导师。"
 
     # ===== 创建专家代理 =====
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
 
     # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
     # 使用 InMemorySaver 实现多轮对话记忆
@@ -485,7 +485,7 @@ def example_3():
     # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
     print("\n[步骤 1] 创建子代理...")
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
 
     # 数据分析子代理
     data_analyst_agent = create_agent(
@@ -726,7 +726,7 @@ def example_4():
         return risk_db.get(project_type, f"暂无 {project_type} 项目的风险评估。")
 
     # ===== 创建领域专用 Agent =====
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
 
     market_agent = create_agent(
         model=model,
@@ -976,7 +976,7 @@ def example_5():
         return reviews.get(feature, f"暂无 '{feature}' 的商业评审数据。")
 
     # ===== 步骤 2：创建子代理（独立的领域专用 Agent）=====
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.2)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.2)
 
     # 技术评审子代理
     technical_agent = create_agent(
@@ -1208,7 +1208,7 @@ def example_checkpointing():
         """简单工具。"""
         return f"处理结果：{query}"
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
 
     # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
     # 模式 1：继承 Checkpointer（默认）

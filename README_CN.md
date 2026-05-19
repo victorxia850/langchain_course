@@ -1,10 +1,10 @@
 # LangChain 系统性自学课程
 
-> 从零基础到精通：构建 AI Agent、RAG 系统、多代理协作与深度研究工具。bilibili视频地址：https://www.bilibili.com/video/BV1BnDxBaEdP
+> 从零基础到精通：构建 AI Agent、RAG 系统、多代理协作与深度研究工具。
 
 ## 📚 课程概述
 
-本课程是一套完整的 LangChain 生态系统学习路径，涵盖从基础环境搭建到高级多代理系统开发的全流程。通过 27 节系统课程，你将掌握：
+本课程是一套完整的 LangChain 生态系统学习路径，涵盖从基础环境搭建到高级多代理系统开发的全流程。通过 27 个小项目，你将掌握：
 
 - ✅ **LangChain 核心**：模型调用、提示词工程、工具系统、Agent 架构
 - ✅ **RAG 系统**：语义搜索、向量存储、检索增强生成
@@ -92,15 +92,16 @@
 
 ```bash
 # 安装 Python 3.10+（如未安装）
-brew install python@3.10
+brew install python
 
 # 创建虚拟环境
-python -m venv venv
-source venv/bin/activate  # macOS/Linux
-# 或 venv\Scripts\activate  # Windows
+brew install uv
+uv init
+uv venv
+source .venv/bin/activate  
 
 # 安装依赖
-pip install langchain langchain-openai langgraph
+uv pip install langchain langchain-openai langgraph
 ```
 
 ### 2. 配置环境变量

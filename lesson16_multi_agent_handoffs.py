@@ -101,7 +101,7 @@ def example_1():
         return f"用户 {user_id} 的账户设置已重置为默认值"
 
     # 初始化模型
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
 
     # 创建客服代理
     customer_service_agent = create_agent(
@@ -200,7 +200,7 @@ def example_2():
         """获取主管审批。"""
         return f"主管已批准：{action}"
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
 
     # 一级代理
     tier1_agent = create_agent(
@@ -329,7 +329,7 @@ def example_3():
         """审核工单处理结果。"""
         return f"工单 {ticket_id} 审核通过，可以关闭"
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
 
     # 接单代理
     intake_agent = create_agent(
@@ -402,7 +402,7 @@ def example_4():
 
     from langgraph.checkpoint.memory import InMemorySaver
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
     checkpointer = InMemorySaver()
 
     # ═════════════════════════════════════════════════════════
@@ -819,7 +819,7 @@ def example_5():
     # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
     # 多代理架构：三个阶段的代理
     # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
 
     # 售前代理
     # 注意：不再使用 context_schema，而是通过 state_schema 定义持久化的 context
@@ -1187,7 +1187,7 @@ def example_6():
         issues = {"E001": "网络超时", "E002": "DNS错误", "E003": "SSL证书过期"}
         return f"诊断结果：{issues.get(error_code, '未知错误')}"
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0)
 
     # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
     # 构建多节点图（使用 goto 直接跳转，无需条件边）
@@ -1311,7 +1311,7 @@ def example_7():
     from langchain_core.messages import AnyMessage
     from langchain.chat_models import init_chat_model
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0)
 
     # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
     # 定义共享状态
@@ -1521,7 +1521,7 @@ def example_8():
     # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
     # 定义子代理
     # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0)
 
     # 研究代理
     @tool

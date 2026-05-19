@@ -48,7 +48,7 @@ def example_1():
     """
     print("\n===== 示例 1：StateBackend 临时存储 =====")
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
 
     agent = create_deep_agent(
         model=model, system_prompt="你是一个测试助手，使用 StateBackend（默认）。", backend=StateBackend
@@ -129,7 +129,7 @@ def example_2():
             return f"未找到：{namespace}/{key}"
         return f"{namespace}/{key} = {json.dumps(data.value, ensure_ascii=False)}"
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
 
     # store = InMemoryStore()
     store = get_postgres_store()
@@ -190,7 +190,7 @@ def example_3():
     demo_dir = os.path.join(os.getcwd(), "deepagents_fs_demo")
     os.makedirs(demo_dir, exist_ok=True)
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
 
     agent = create_deep_agent(
         model=model,
@@ -310,7 +310,7 @@ def example_4():
     demo_dir = os.path.join(os.getcwd(), "deepagents_shell_demo")
     os.makedirs(demo_dir, exist_ok=True)
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
 
     agent = create_deep_agent(
         model=model,
@@ -408,7 +408,7 @@ def example_5():
     backend = DaytonaSandbox(sandbox=sandbox)
 
     # 4. 初始化模型
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
 
     # 5. 创建 Agent
     agent = create_deep_agent(
@@ -654,7 +654,7 @@ def example_6():
         working_dir="/workspace",
     )
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
     # 创建使用沙箱的 Agent
     agent = create_deep_agent(
         model=model,
@@ -859,7 +859,7 @@ def example_7():
         timeout_minutes=10,
     )
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
 
     agent = create_deep_agent(
         model=model,
@@ -899,7 +899,7 @@ def example_8():
     """
     print("\n===== 示例 8：CompositeBackend 组合使用 =====")
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
 
     # composite_backend = CompositeBackend(
     #     default=StateBackend(),

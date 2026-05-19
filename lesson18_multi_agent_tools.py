@@ -101,7 +101,7 @@ def example_1():
         key = f"{metric}_{horizon}"
         return predictions.get(key, "数据不足，无法预测")
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
 
     # 创建具备多项技能的代理
     analyst_agent = create_agent(
@@ -212,7 +212,7 @@ def example_2():
             cost = "高"
         return f"预估查询成本：{cost}"
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
 
     # 基础模式代理（只有基础技能）
     basic_agent = create_agent(
@@ -352,7 +352,7 @@ def example_3():
         """生成数据洞察。"""
         return f"基于数据摘要 '{data_summary}' 的洞察：\n- 趋势稳定\n- 建议保持监控"
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
 
     # Level 1 代理
     level1_agent = create_agent(
@@ -515,7 +515,7 @@ def example_4():
     register_skill("keywords", "提取关键词", extract_keywords, "language")
     register_skill("detect_lang", "检测语言", detect_language, "language")
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
 
     # 创建代理（使用全部技能）
     full_agent = create_agent(
@@ -645,7 +645,7 @@ def example_5():
         }
         return formulas.get(subject, "暂无该公式")
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
 
     # 全能代理（所有技能）
     omnibus_agent = create_agent(

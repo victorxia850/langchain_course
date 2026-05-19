@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/langchain_course-main.iml" filepath="$PROJECT_DIR$/.idea/langchain_course-main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/langchain_course.iml" filepath="$PROJECT_DIR$/.idea/langchain_course.iml" />
     </modules>
   </component>
 </project>

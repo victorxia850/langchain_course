@@ -121,7 +121,7 @@ def example_1():
             return f"个人信息:\n- 姓名: {p['name']}\n- 年龄: {p['age']}\n- 职业: {p['occupation']}"
         return "暂无个人信息，请先保存资料"
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0)
 
     agent = create_agent(
         model=model,
@@ -204,7 +204,7 @@ def example_2():
             persona += "分析: 编程爱好者"
         return persona
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
 
     agent = create_agent(
         model=model,
@@ -345,7 +345,7 @@ def example_3():
 
         return output
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0)
 
     agent = create_agent(
         model=model, tools=[search_notes], system_prompt="你是一个笔记管理助手，帮助搜索和管理笔记。", store=store
@@ -419,7 +419,7 @@ def example_4():
 
         return output
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0)
 
     agent = create_agent(
         model=model,
@@ -526,7 +526,7 @@ def example_5():
         rec_courses = [courses[cid]["name"] for cid in recommendations]
         return f"推荐课程:\n" + "\n".join(f"- {name}" for name in rec_courses)
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
 
     agent = create_agent(
         model=model,

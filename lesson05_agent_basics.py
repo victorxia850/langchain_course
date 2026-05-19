@@ -53,7 +53,7 @@ def example_1():
             return "计算错误"
 
     # 初始化模型
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0)
 
     # 创建 Agent
     agent = create_agent(
@@ -137,7 +137,7 @@ def example_2():
         return None
 
     # 创建带所有参数的 Agent
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.5)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.5)
 
     agent = create_agent(
         model=model,  # 模型实例
@@ -258,7 +258,7 @@ def example_3():
         humidity = {"北京": 40, "上海": 65, "广州": 80}
         return str(humidity.get(city, 50))
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0)
 
     agent = create_agent(
         model=model,
@@ -405,7 +405,7 @@ def example_4():
         """搜索信息。"""
         return f"关于 '{query}' 的信息..."
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0)
 
     agent = create_agent(
         model=model, tools=[search_info], system_prompt="你是一个信息查询助手。", middleware=[track_tool_usage]
@@ -496,7 +496,7 @@ def example_5():
             return text
         return text[:max_length] + "..."
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3, max_tokens=800)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3, max_tokens=800)
 
     agent = create_agent(
         model=model,

@@ -79,7 +79,7 @@ def example_1():
         }
         return examples.get((language, topic), f"暂无 {language} 的 {topic} 示例")
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
 
     agent = create_agent(
         model=model,
@@ -165,7 +165,7 @@ def example_2():
         }
         return explanations.get(concept, f"暂无 {concept} 的解释")
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.5)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.5)
 
     agent = create_agent(
         model=model,
@@ -365,7 +365,7 @@ def example_3():
         return f"演示结果: {query}"
 
     model = init_chat_model(
-        "doubao-seed-2.0-lite",
+        "deepseek-chat",
         model_provider="openai",
         temperature=0.5,
     )
@@ -495,7 +495,7 @@ def example_4():
         }
         return tips.get(topic.lower(), f"暂无 {topic} 的技巧")
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.5)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.5)
 
     agent = create_agent(
         model=model,
@@ -557,7 +557,7 @@ def example_5():
                 print(f"[重试中间件] 失败，准备重试: {e}")
 
     simple_model = init_chat_model(
-        "doubao-seed-2.0-lite",
+        "deepseek-chat",
         model_provider="openai",
         temperature=0.3,
     )
@@ -717,7 +717,7 @@ def example_6():
         return "当前活动：新用户注册立减 50 元，满 200 包邮"
 
     model = init_chat_model(
-        "doubao-seed-2.0-lite",
+        "deepseek-chat",
         model_provider="openai",
         temperature=0.5
     )

@@ -42,7 +42,7 @@ def example_1():
     # 配置 1：低温（确定性输出，适合精确任务）
     print("\n--- 配置 1：temperature=0（确定性输出）---")
     # model_deterministic = init_chat_model(
-    #     "doubao-seed-2.0-lite", model_provider="openai", temperature=0  # 完全确定，每次输出相同
+    #     "deepseek-chat", model_provider="openai", temperature=0  # 完全确定，每次输出相同
     # )
     # # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
     # # 代码解释：temperature=0
@@ -60,7 +60,7 @@ def example_1():
     # # 配置 2：高温（创造性输出，适合创意任务）
     # print("\n--- 配置 2：temperature=0.9（创造性输出）---")
     # model_creative = init_chat_model(
-    #     "doubao-seed-2.0-lite", model_provider="openai", temperature=0.9  # 高度随机，更有创意
+    #     "deepseek-chat", model_provider="openai", temperature=0.9  # 高度随机，更有创意
     # )
 
     # agent2 = create_agent(model=model_creative, system_prompt="你是一个诗人，用诗意的语言回答任何问题。")
@@ -71,7 +71,7 @@ def example_1():
     # 配置 3：限制输出长度
     print("\n--- 配置 3：max_tokens=50（限制输出长度）---")
     model_short = init_chat_model(
-        "doubao-seed-2.0-lite", model_provider="openai", max_tokens=50, extra_body={"thinking": {"type": "disabled"}}
+        "deepseek-chat", model_provider="openai", max_tokens=50, extra_body={"thinking": {"type": "disabled"}}
     )
     # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
     # 代码解释：max_tokens=50
@@ -106,7 +106,7 @@ def example_2():
     print("\n===== 示例 2：消息类型与多轮对话 =====")
 
     # 初始化模型
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai")
+    model = init_chat_model("deepseek-chat", model_provider="openai")
 
     # 创建翻译 Agent
     agent = create_agent(model=model, system_prompt="你是一个专业的翻译助手，擅长中英互译。")
@@ -205,7 +205,7 @@ def example_3():
         return f"{city} {data['condition']}，{data['temp']}°C"
 
     # 初始化模型
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.5)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.5)
 
     # 创建带结构化输出的 Agent
     agent = create_agent(
@@ -264,7 +264,7 @@ def example_4():
     print("\n===== 示例 4：流式输出 =====")
 
     # 初始化模型
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai")
+    model = init_chat_model("deepseek-chat", model_provider="openai")
 
     # 创建 Agent
     agent = create_agent(model=model, system_prompt="你是一个有创意的作家，擅长写短篇故事。")
@@ -330,7 +330,7 @@ def example_4():
         #             "langgraph_checkpoint_ns": "model:bae59fa4-95b9-b206-cdc5-6c07c96ba89d",
         #             "checkpoint_ns": "model:bae59fa4-95b9-b206-cdc5-6c07c96ba89d",
         #             "ls_provider": "openai",
-        #             "ls_model_name": "doubao-seed-2.0-lite",
+        #             "ls_model_name": "deepseek-chat",
         #             "ls_model_type": "chat",
         #             "ls_temperature": None,
         #         },
@@ -434,7 +434,7 @@ def example_5():
 
     # 初始化模型（带参数配置）
     model = init_chat_model(
-        "doubao-seed-2.0-lite",
+        "deepseek-chat",
         model_provider="openai",
         temperature=0.3,  # 较低的温度，适合数据分析
         max_tokens=800,

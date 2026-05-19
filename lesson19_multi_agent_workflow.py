@@ -91,7 +91,7 @@ def example_1():
         return f"[通知已发送] 订单 {order_id}: {message}"
 
     # 初始化模型
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
 
     # Agent 负责沟通解释
     agent = create_agent(
@@ -195,7 +195,7 @@ def example_2():
 
         return f"已为 {emp['name']} 安排培训: {', '.join(training)}"
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
 
     agent = create_agent(
         model=model,
@@ -300,7 +300,7 @@ def example_3():
         else:
             return f"[技术工单 {ticket_id}] 已加入技术队列，按序处理"
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
 
     agent = create_agent(
         model=model,
@@ -399,7 +399,7 @@ def example_4():
             f"  评级: {'优秀' if data.get('uptime', 0) >= 99.9 else '良好'}"
         )
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
 
     agent = create_agent(
         model=model,
@@ -568,7 +568,7 @@ def example_5():
         print(result)
         return result
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
 
     agent = create_agent(
         model=model,
@@ -716,7 +716,7 @@ def example_6():
             ensure_ascii=False,
         )
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
 
     # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
     # 3. 定义节点函数

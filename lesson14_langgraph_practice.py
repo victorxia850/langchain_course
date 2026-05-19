@@ -218,7 +218,7 @@ def example_1():
         return f"数据库中的表：{', '.join(database_schema.keys())}"
 
     # 初始化模型
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.2)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.2)
 
     # 创建 SQL Agent
     sql_agent = create_agent(
@@ -314,7 +314,7 @@ def example_2():
         return f"工单已创建！编号：{ticket_id}，预计处理时间：{eta_map.get(priority, '24 小时')}"
 
     # 初始化模型
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
 
     # 创建工作流 Agent
     workflow_agent = create_agent(
@@ -399,7 +399,7 @@ def example_3():
         return f"缓存中无 '{endpoint}' 数据"
 
     # 初始化模型
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
 
     # 创建带错误处理的 Agent
     error_handling_agent = create_agent(
@@ -671,7 +671,7 @@ def example_4():
         return "\n\n".join([f"【{r['title']}】\n{r['content']}" for r in results])
 
     # 初始化模型
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
 
     # 创建 RAG Agent
     rag_agent = create_agent(
@@ -912,7 +912,7 @@ GitHub Stars: 28k+，是最活跃的开源向量数据库项目。
         print("\n--- 阶段 3：创建 RAG Agent ---")
 
         # 初始化模型
-        model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+        model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
 
         # 创建 Agent（使用 InMemorySaver 保存状态）
         rag_agent = create_agent(

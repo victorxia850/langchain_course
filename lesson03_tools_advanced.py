@@ -114,7 +114,7 @@ def example_1():
             return f"计算错误: {e}"
 
     # 初始化模型
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
 
     # 创建 Agent
     agent = create_agent(
@@ -281,7 +281,7 @@ def example_2():
         return f"{city} 酒店 ({room_type}):\n" + "\n".join(results)
 
     # 初始化模型
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
 
     # 创建旅行助手 Agent
     agent = create_agent(
@@ -519,7 +519,7 @@ def example_3():
         return f"关于 '{topic}' 的报告已生成。"
 
     # 初始化模型
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
 
     # 创建 Agent
     agent = create_agent(
@@ -710,7 +710,7 @@ def example_4():
         return "错误: 未知失败"
 
     # 初始化模型
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3)
 
     # 创建 Agent
     agent = create_agent(
@@ -875,7 +875,7 @@ def example_5():
             return f"抱歉，该订单暂不符合退货条件。\n" f"  - 原因: {policy['reason']}\n" f"如有问题，请联系客服"
 
     # 初始化模型
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0.3, max_tokens=600)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0.3, max_tokens=600)
 
     # 创建电商客服 Agent
     agent = create_agent(

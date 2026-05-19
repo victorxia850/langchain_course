@@ -264,7 +264,7 @@ def example_3():
     """
     print("\n===== 示例 3：消息图 - 对话流程 =====")
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0)
 
     # 定义节点
     def call_model(state: MessagesState) -> dict:
@@ -392,7 +392,7 @@ def example_5():
     """
     print("\n===== 示例 5：综合实战 - 客服路由系统 =====")
 
-    model = init_chat_model("doubao-seed-2.0-lite", model_provider="openai", temperature=0)
+    model = init_chat_model("deepseek-chat", model_provider="openai", temperature=0)
 
     class CustomerState(MessagesState):
         category: str
