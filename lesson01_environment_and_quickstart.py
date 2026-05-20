@@ -109,8 +109,7 @@ def example_1():
     # create_react_agent。自动处理以下逻辑：
     #
     #   1. 工具绑定：model.bind_tools(tools)
-    #   2. System Prompt 注入：在消息前插入
-    #      SystemMessage
+    #   2. System Prompt 注入：在消息前插入 SystemMessage
     #   3. ReAct 循环：Reason → Act → Observe
     #   4. 消息状态管理：自动维护对话历史
     #   5. 结构化输出：response_format 参数
@@ -273,9 +272,9 @@ def example_2():
     )
     # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
     # Agent 发现用户问天气时，会自动：
-    #   1. 调用 get_weather(city="北京")
-    #   2. 拿到工具返回结果
-    #   3. 生成最终回答
+    #   1. 调用工具： get_weather(city="北京")
+    #   2. 拿到工具返回结果并给到大模型
+    #   3. 大模型最后生成最终回答
     # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
     print(f"AI 回复: {result['messages'][-1].content}")
@@ -399,17 +398,17 @@ def example_4():
     print(f"AI: {result1['messages'][-1].content}")
 
     print("\n--- 第二轮对话 ---")
+    # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    # AIMessage：将上一轮的 AI 回复作为历史传入
+    # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    # 这样 Agent 能看到之前的对话，
+    # 做出连续的翻译。
+    # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
     result2 = agent.invoke(
         {
             "messages": [
                 SystemMessage("你是一个专业的中英翻译助手。"),
                 HumanMessage("请翻译：Hello, World!"),
-                # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-                # AIMessage：将上一轮的 AI 回复作为历史传入
-                # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-                # 这样 Agent 能看到之前的对话，
-                # 做出连续的翻译。
-                # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
                 AIMessage(result1["messages"][-1].content),
                 HumanMessage("再翻译一下：Good morning!"),
             ]
@@ -545,4 +544,4 @@ def main(example_number: int):
 
 
 if __name__ == "__main__":
-    main(2)
+    main(5)
