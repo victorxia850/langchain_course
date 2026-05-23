@@ -220,7 +220,7 @@ langchain_course/
 
 ## 📄 许可证
 
-本项目仅供学习使用。
+本项目 Fork / 参考自以下开源项目：https://github.com/yaoqin5588/langchain_course。 在学习与调试过程中，对部分代码和内容进行了修改与补充，仅用于个人学习与实践。如涉及转载，请参考原项目说明。
 
 ---
 
